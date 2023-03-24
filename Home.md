@@ -1,6 +1,6 @@
 ### TOC
-1.[My Topic Title](#image)
-2.[Email](#email-link)
+1. [My Topic Title](#image)
+2. [Email](#email-link)
 
 # Table
 Here is a sample table.
