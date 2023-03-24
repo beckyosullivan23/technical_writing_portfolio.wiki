@@ -5,6 +5,6 @@ Here is a sample table.
 | col1 text | col2 text | col3 text |
 
 ## Table 2
-![image](https://user-images.githubusercontent.com/)
+![image](https://user-images.githubusercontent.com/technical_writing_portfolio/blob/main/s2_sidebar.PNG)
 
 ### Table 3
