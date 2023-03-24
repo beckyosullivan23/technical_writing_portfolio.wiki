@@ -8,3 +8,4 @@ Here is a sample table.
 ![image](https://user-images.githubusercontent.com/technical_writing_portfolio/blob/main/s2_sidebar.PNG)
 
 ### Table 3
+Email [beckyosullivan23@gmail.com](mailto:beckyosullivan23@gmail.com)
