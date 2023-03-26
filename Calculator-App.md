@@ -30,14 +30,19 @@ In this example, 2 and 6 will be added together.
 
 1. Select number 2 button, the number 2 will then appear in the input field.
 
+![cal2](https://github.com/beckyosullivan23/technical_writing_drafts/blob/27abb2fdba15f0835fb40c48eac206b3b80ae68f/calc2.PNG)
 
 2. Select the + button, the + will appear in the top left corner of the input field.
 
+![cal3](https://github.com/beckyosullivan23/technical_writing_drafts/blob/27abb2fdba15f0835fb40c48eac206b3b80ae68f/calc3.PNG)
 
 3. Select number 6 button, the number 6 will then appear in the input field.
 
+![cal4](https://github.com/beckyosullivan23/technical_writing_drafts/blob/27abb2fdba15f0835fb40c48eac206b3b80ae68f/calc4.PNG)
 
 4. Select the = button, the number 8 appear in the input field. This is the correct result. 
+
+![cal5](https://github.com/beckyosullivan23/technical_writing_drafts/blob/27abb2fdba15f0835fb40c48eac206b3b80ae68f/calc5.PNG)
 
 
 
