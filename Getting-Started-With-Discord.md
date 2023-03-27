@@ -21,7 +21,7 @@ As a Discord user, you can add other users as friends. This allows them to direc
 
 1. Open the Discord app.
 
-2. Click on the green "Add Friend" button on the top of the screen.
+2. Click on the green Add Friend button on the top of the screen.
 
 ![f1](https://github.com/beckyosullivan23/technical_writing_portfolio/blob/e71dee33f6ecb0997aa4cb51bdd9afa7651ce811/f1n.PNG)
 
@@ -31,7 +31,7 @@ As a Discord user, you can add other users as friends. This allows them to direc
 ![f3](https://github.com/beckyosullivan23/technical_writing_portfolio/blob/e71dee33f6ecb0997aa4cb51bdd9afa7651ce811/f3.PNG)
 
 
-4. Click the blue "Send Friend Request" button. For a positive result, you will receive a success message.
+4. Click the blue Send Friend Request button. For a positive result, you will receive a success message.
 
 ![f4](https://github.com/beckyosullivan23/technical_writing_portfolio/blob/e71dee33f6ecb0997aa4cb51bdd9afa7651ce811/f4.PNG)
 
@@ -43,7 +43,7 @@ A Discord server is a space for groups of friends and communities to stay in tou
 
 ### How to join a server?
 
-1. Select Add a Server icon from the side menu.
+1. Select + icon from the side menu.
 
 
 
@@ -57,7 +57,7 @@ A Discord server is a space for groups of friends and communities to stay in tou
 
 ### How to create a server?
 
-1. Select Add a Server icon from the side menu.
+1. Select + icon from the side menu.
 
 
 
